@@ -1,0 +1,65 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: wedora-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: wedora
+      POSTGRES_USER: wedora
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - wedora_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U wedora -d wedora"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - wedora
+    # No published port: the database is reachable only inside this network.
+
+  migrate:
+    build:
+      context: .
+      target: migrator
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - wedora
+    restart: "no"
+
+  app:
+    build:
+      context: .
+      target: runner
+    container_name: wedora-app
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: ${DATABASE_URL}
+      AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET in .env}
+      AUTH_URL: ${AUTH_URL}
+      AUTH_TRUST_HOST: "true"
+      NEXT_PUBLIC_APP_URL: ${NEXT_PUBLIC_APP_URL}
+      STORAGE_DRIVER: local
+      STORAGE_PATH: /data/storage
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:3000:3000" # put HTTPS (reverse proxy or Cloudflare Tunnel) in front
+    volumes:
+      - wedora_storage:/data/storage
+    networks:
+      - wedora
+
+volumes:
+  wedora_db:
+  wedora_storage:
+
+networks:
+  wedora:
+    driver: bridge

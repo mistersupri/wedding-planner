@@ -1,0 +1,44 @@
+{
+  "name": "wedora",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "TZ=Asia/Jakarta next dev",
+    "build": "TZ=Asia/Jakarta next build",
+    "start": "TZ=Asia/Jakarta next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "5.3.0",
+    "@fontsource/cormorant-garamond": "5.3.0",
+    "@prisma/client": "6.19.3",
+    "argon2": "0.45.2",
+    "date-fns": "4.4.0",
+    "lucide-react": "1.88.0",
+    "next": "16.5.0",
+    "next-auth": "5.0.0-beta.32",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.34",
+    "prisma": "6.19.3",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

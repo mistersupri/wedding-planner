@@ -1,0 +1,2462 @@
+{
+ "items": [
+  {
+   "no": 1,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Handuk couple",
+   "qty": 2,
+   "price": 79000,
+   "total": 158000,
+   "paid": 158000,
+   "vendor": "Howel and Co",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/9KdpmwGWUM"
+  },
+  {
+   "no": 2,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Piyama Couple",
+   "qty": 1,
+   "price": 230000,
+   "total": 230000,
+   "paid": 230000,
+   "vendor": "Oanna",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/9ztvUkKRgw"
+  },
+  {
+   "no": 3,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Mukena",
+   "qty": 1,
+   "price": 168750,
+   "total": 168750,
+   "paid": 168750,
+   "vendor": "Alluna Collection",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/1Lbao55eKY"
+  },
+  {
+   "no": 4,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Sajadah",
+   "qty": 1,
+   "price": 58199,
+   "total": 58199,
+   "paid": 58199,
+   "vendor": "At Taqwa Store",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/2g5CW40QSQ"
+  },
+  {
+   "no": 5,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Al-Quran + Tasbih",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Qur'an Tigadara",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "Tigadara"
+  },
+  {
+   "no": 6,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Shoulder Bag",
+   "qty": 1,
+   "price": 1000000,
+   "total": 1000000,
+   "paid": 0,
+   "vendor": "Alona",
+   "inPackage": false,
+   "status": "Belum",
+   "note": "Alona"
+  },
+  {
+   "no": 7,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Jam Tangan",
+   "qty": 1,
+   "price": 1600000,
+   "total": 1600000,
+   "paid": 1600000,
+   "vendor": "Seiko vintage rumah horologi",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "Rumah Horologi"
+  },
+  {
+   "no": 8,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Lipstick glasting shade 15+12",
+   "qty": 2,
+   "price": 85000,
+   "total": 170000,
+   "paid": 170000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Belum",
+   "note": "https://s.shopee.co.id/5L7j9I2JOr"
+  },
+  {
+   "no": 9,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Pensil alis",
+   "qty": 1,
+   "price": 48000,
+   "total": 48000,
+   "paid": 48000,
+   "vendor": "Sea make up",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/3Vg50Y96Gc"
+  },
+  {
+   "no": 10,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Mascara",
+   "qty": 1,
+   "price": 120000,
+   "total": 120000,
+   "paid": 120000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/4Avlne1PGc"
+  },
+  {
+   "no": 11,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Loose Powder",
+   "qty": 1,
+   "price": 75000,
+   "total": 75000,
+   "paid": 75000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/4fs2MS92eM"
+  },
+  {
+   "no": 12,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Cushion",
+   "qty": 1,
+   "price": 175000,
+   "total": 175000,
+   "paid": 175000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/BPd04AiLC"
+  },
+  {
+   "no": 13,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Concealer",
+   "qty": 1,
+   "price": 49000,
+   "total": 49000,
+   "paid": 49000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/3LMeoV7wir"
+  },
+  {
+   "no": 14,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Blush on",
+   "qty": 1,
+   "price": 50000,
+   "total": 50000,
+   "paid": 50000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/4fs2MWOc1j"
+  },
+  {
+   "no": 15,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Setting spray",
+   "qty": 1,
+   "price": 88000,
+   "total": 88000,
+   "paid": 88000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/7fVdyMpbwK"
+  },
+  {
+   "no": 16,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Facial wash",
+   "qty": 1,
+   "price": 50000,
+   "total": 50000,
+   "paid": 50000,
+   "vendor": "Hadalabo",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/16CubCDKV"
+  },
+  {
+   "no": 17,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Toner",
+   "qty": 1,
+   "price": 50000,
+   "total": 50000,
+   "paid": 50000,
+   "vendor": "Hadalabo",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/10yk6aHtyf"
+  },
+  {
+   "no": 18,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Serum",
+   "qty": 1,
+   "price": 88000,
+   "total": 88000,
+   "paid": 88000,
+   "vendor": "Hadalabo",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/W2TWkW8FY"
+  },
+  {
+   "no": 19,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Moisturizer",
+   "qty": 1,
+   "price": 57000,
+   "total": 57000,
+   "paid": 57000,
+   "vendor": "Hadalabo",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/4qBSfgIs38"
+  },
+  {
+   "no": 20,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Sunscreen",
+   "qty": 1,
+   "price": 60000,
+   "total": 60000,
+   "paid": 60000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/40cLoNa9ZN"
+  },
+  {
+   "no": 21,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Micellar water",
+   "qty": 1,
+   "price": 62000,
+   "total": 62000,
+   "paid": 62000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/70FxO9I8F0"
+  },
+  {
+   "no": 22,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Hair Care",
+   "qty": 1,
+   "price": 293500,
+   "total": 293500,
+   "paid": 293500,
+   "vendor": "Diane",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/5VR9Qdy9uy"
+  },
+  {
+   "no": 23,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Body Care Jasmine Tea + PearFreesiaLotion",
+   "qty": 1,
+   "price": 327500,
+   "total": 327500,
+   "paid": 327500,
+   "vendor": "Elmer",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/8phd40rNAX"
+  },
+  {
+   "no": 24,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Parfume",
+   "qty": 1,
+   "price": 420000,
+   "total": 420000,
+   "paid": 420000,
+   "vendor": "Satin blanc Mykonos",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://id.shp.ee/8L36BquH"
+  },
+  {
+   "no": 25,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Scrub",
+   "qty": 1,
+   "price": 60000,
+   "total": 60000,
+   "paid": 60000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/9UxI99bnGU"
+  },
+  {
+   "no": 26,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Mouthwash",
+   "qty": 1,
+   "price": 28000,
+   "total": 28000,
+   "paid": 28000,
+   "vendor": "Listerine",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/9011eiPrxw"
+  },
+  {
+   "no": 27,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Eye Cream",
+   "qty": 1,
+   "price": 101000,
+   "total": 101000,
+   "paid": 101000,
+   "vendor": "Hadalabo",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/1qXr7GC2ER"
+  },
+  {
+   "no": 28,
+   "category": "SESERAHAN (Estimasi 8 kotak)",
+   "item": "Lipbalm",
+   "qty": 1,
+   "price": 80000,
+   "total": 80000,
+   "paid": 80000,
+   "vendor": "Wardah",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://s.shopee.co.id/1BIADkn7vR"
+  },
+  {
+   "no": 29,
+   "category": "HIAS SESERAHAN DAN MAHAR",
+   "item": "Hias Mahar",
+   "qty": 1,
+   "price": 600000,
+   "total": 600000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 30,
+   "category": "HIAS SESERAHAN DAN MAHAR",
+   "item": "Hias seserahan",
+   "qty": 1,
+   "price": 300000,
+   "total": 300000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 31,
+   "category": "MAHAR DAN CINCIN",
+   "item": "Cincin Emas 12K (3.17gr) & Cincin Silver",
+   "qty": 1,
+   "price": 11357000,
+   "total": 11357000,
+   "paid": 11357000,
+   "vendor": "Kotagede Jewelry",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "DP 80%"
+  },
+  {
+   "no": 32,
+   "category": "MAHAR DAN CINCIN",
+   "item": "Uang Tunai",
+   "qty": 1,
+   "price": 1000000,
+   "total": 1000000,
+   "paid": 1000000,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Lunas",
+   "note": null
+  },
+  {
+   "no": 33,
+   "category": "MAHAR DAN CINCIN",
+   "item": "Logam Mulia 24 Karat (per gram)",
+   "qty": 16,
+   "price": 2800000,
+   "total": 44800000,
+   "paid": 44800000,
+   "vendor": "Antam",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": null
+  },
+  {
+   "no": 34,
+   "category": "WEDDING ALL IN + CATERING",
+   "item": "Venue, Dekorasi, MUA, Entertainment, Catering 500 Pax",
+   "qty": 1,
+   "price": 85100000,
+   "total": 85100000,
+   "paid": 6000000,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": false,
+   "status": "Sudah DP",
+   "note": null
+  },
+  {
+   "no": 35,
+   "category": "WEDDING ALL IN + CATERING",
+   "item": "Tambahan Catering VIP",
+   "qty": 25,
+   "price": 60000,
+   "total": 1500000,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 36,
+   "category": "WEDDING ALL IN + CATERING",
+   "item": "Tambahan Catering Umum",
+   "qty": 141,
+   "price": 60000,
+   "total": 8460000,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 37,
+   "category": "VENUE",
+   "item": "Islamic Center Bekasi",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 38,
+   "category": "DECOR",
+   "item": "Dekorasi",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 39,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Makeup CPW (Makeup)",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 40,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Makeup Keluarga",
+   "qty": 4,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 41,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Akad: Payet",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 42,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Akad: Baju CPW (Veil)",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 43,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Akad: Baju CPW (Headpiece)",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 44,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Akad: Heels",
+   "qty": 1,
+   "price": 1600000,
+   "total": 1600000,
+   "paid": 1600000,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Lunas",
+   "note": null
+  },
+  {
+   "no": 45,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Resepsi: Payet",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 46,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Resepsi: Baju CPW (Veil)",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 47,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Resepsi: Baju CPW (Headpiece)",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 48,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPW (Dress) - Resepsi: Baju CPW (Jilbab)",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 49,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju CPP: Pantofel",
+   "qty": 1,
+   "price": 1383400,
+   "total": 1383400,
+   "paid": 1383400,
+   "vendor": "Andre Anthony",
+   "inPackage": false,
+   "status": "Lunas",
+   "note": "https://vt.tokopedia.com/t/ZS9B5f9MWtUXm-9PbWS/"
+  },
+  {
+   "no": 50,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju Ibu (Atasan): Baju Ibu (Bawahan)",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Atasan alternatif dress karena atasan sudah tidak diproduksi; Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 51,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju Ibu (Atasan): Baju Ibu (Jilbab + Veil)",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Atasan alternatif dress karena atasan sudah tidak diproduksi; Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 52,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju Ayah/Abang (Blazer + Celana): Baju Ayah/Abang (Dasi)",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Lise Wedding",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara (busana: Lise Wedding)"
+  },
+  {
+   "no": 53,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju Among Tamu: Dress Janggan/Gamis",
+   "qty": 22,
+   "price": 200000,
+   "total": 4400000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 54,
+   "category": "ATTIRE + MAKEUP",
+   "item": "Baju Among Tamu: Baju Batik",
+   "qty": 26,
+   "price": 150000,
+   "total": 3900000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 55,
+   "category": "DOKUMENTASI ACARA",
+   "item": "Photography & Videography",
+   "qty": 1,
+   "price": 9500000,
+   "total": 9500000,
+   "paid": 3500000,
+   "vendor": "Minimal Pictures",
+   "inPackage": false,
+   "status": "Sudah DP",
+   "note": "DP Prewed + Wedding - Rp. 500.000 + Pelunasan Prewedding Rp. 3.000.000"
+  },
+  {
+   "no": 56,
+   "category": "SOUVENIR",
+   "item": "Mangkok Kecil (VIP)",
+   "qty": 0,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Selesai",
+   "note": null
+  },
+  {
+   "no": 57,
+   "category": "SOUVENIR",
+   "item": "Tumbler (Umum)",
+   "qty": 400,
+   "price": 5800,
+   "total": 2320000,
+   "paid": 1320000,
+   "vendor": "Arisyi Souvenir",
+   "inPackage": false,
+   "status": "Sudah DP",
+   "note": "Tumbler 400 pcs. DP aktual Rp1.320.000 (sesuai checklist vendor); sebelumnya 60% = Rp1.392.000"
+  },
+  {
+   "no": 58,
+   "category": "UNDANGAN + GUEST BOOK",
+   "item": "Undangan digital",
+   "qty": 386,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 59,
+   "category": "UNDANGAN + GUEST BOOK",
+   "item": "Undangan fisik",
+   "qty": 230,
+   "price": 5500,
+   "total": 1265000,
+   "paid": 1265000,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Lunas",
+   "note": null
+  },
+  {
+   "no": 60,
+   "category": "UNDANGAN + GUEST BOOK",
+   "item": "Guest Book",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 61,
+   "category": "Acara",
+   "item": "Master of Ceremony",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 62,
+   "category": "Acara",
+   "item": "Wedding Organizer",
+   "qty": 1,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": "Tiga Dara Catering",
+   "inPackage": true,
+   "status": "Termasuk paket",
+   "note": "Termasuk paket Tiga Dara"
+  },
+  {
+   "no": 63,
+   "category": "Berkas KUA & Penghulu",
+   "item": "Biaya bawa penghulu",
+   "qty": 1,
+   "price": 600000,
+   "total": 600000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 64,
+   "category": "Berkas KUA & Penghulu",
+   "item": "Pas foto",
+   "qty": 1,
+   "price": 150000,
+   "total": 150000,
+   "paid": 150000,
+   "vendor": "Sendiri",
+   "inPackage": false,
+   "status": "Selesai",
+   "note": null
+  },
+  {
+   "no": 65,
+   "category": "Berkas KUA & Penghulu",
+   "item": "Tes kesehatan",
+   "qty": 2,
+   "price": 0,
+   "total": 0,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Selesai",
+   "note": null
+  },
+  {
+   "no": 66,
+   "category": "Berkas KUA & Penghulu",
+   "item": "Biaya lain-lain (Tip penghulu)",
+   "qty": 1,
+   "price": 200000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 67,
+   "category": "Akomodasi",
+   "item": "Penginapan",
+   "qty": 1,
+   "price": 450000,
+   "total": 450000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 68,
+   "category": "Akomodasi",
+   "item": "Transport",
+   "qty": 2,
+   "price": 200000,
+   "total": 400000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 69,
+   "category": "Lain-Lain",
+   "item": "Uang Tip Saksi",
+   "qty": 2,
+   "price": 100000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 70,
+   "category": "Lain-Lain",
+   "item": "Uang Tip Penerima Tamu",
+   "qty": 4,
+   "price": 300000,
+   "total": 1200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 71,
+   "category": "Lain-Lain",
+   "item": "Uang Tip Qori",
+   "qty": 4,
+   "price": 200000,
+   "total": 800000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 72,
+   "category": "Lain-Lain",
+   "item": "Koordinator Vendor",
+   "qty": 1,
+   "price": 200000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 73,
+   "category": "Lain-Lain",
+   "item": "Koordinator Konsumsi",
+   "qty": 2,
+   "price": 200000,
+   "total": 400000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 74,
+   "category": "Lain-Lain",
+   "item": "Koordinator Mahar & Cincin",
+   "qty": 2,
+   "price": 200000,
+   "total": 400000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 75,
+   "category": "Lain-Lain",
+   "item": "Koordinator Seserahan",
+   "qty": 2,
+   "price": 200000,
+   "total": 400000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 76,
+   "category": "Lain-Lain",
+   "item": "Koordinator Barang",
+   "qty": 1,
+   "price": 200000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 77,
+   "category": "Lain-Lain",
+   "item": "Koordinator Penghulu",
+   "qty": 1,
+   "price": 200000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  },
+  {
+   "no": 78,
+   "category": "Lain-Lain",
+   "item": "Koordinator Amplop",
+   "qty": 1,
+   "price": 200000,
+   "total": 200000,
+   "paid": 0,
+   "vendor": null,
+   "inPackage": false,
+   "status": "Belum",
+   "note": null
+  }
+ ],
+ "guests": {
+  "VIP": 75,
+  "Umum": 541,
+  "Digital": 386,
+  "Fisik": 230
+ },
+ "schedule": [
+  {
+   "title": "DP Gedung",
+   "deadline": null,
+   "amount": 6000000,
+   "status": "Sudah"
+  },
+  {
+   "title": "DP Souvenir",
+   "deadline": null,
+   "amount": 1320000,
+   "status": "Sudah"
+  },
+  {
+   "title": "DP Vendor",
+   "deadline": null,
+   "amount": 1000000,
+   "status": "Sudah"
+  },
+  {
+   "title": "Pelunasan Gedung",
+   "deadline": null,
+   "amount": null,
+   "status": "Belum"
+  },
+  {
+   "title": "Pelunasan Souvenir",
+   "deadline": null,
+   "amount": 1000000,
+   "status": "Belum"
+  },
+  {
+   "title": "Pelunasan Vendor",
+   "deadline": null,
+   "amount": 59790000,
+   "status": "Belum"
+  },
+  {
+   "title": "Pengiriman Souvenir",
+   "deadline": "2026-12-01T00:00:00",
+   "amount": null,
+   "status": "Belum"
+  },
+  {
+   "title": "Persiapan Dekorasi",
+   "deadline": "2026-01-15T00:00:00",
+   "amount": null,
+   "status": "Belum"
+  },
+  {
+   "title": "Teknikal Meeting",
+   "deadline": null,
+   "amount": null,
+   "status": "Belum"
+  },
+  {
+   "title": "DP Foto & Video Prewed & Wedding",
+   "deadline": null,
+   "amount": 500000,
+   "status": "Sudah"
+  },
+  {
+   "title": "Pelunasan DP Foto & Video Prewed",
+   "deadline": null,
+   "amount": 3000000,
+   "status": "Sudah"
+  }
+ ],
+ "techMeeting": [
+  {
+   "no": "No",
+   "topic": "Topik",
+   "question": "Pertanyaan",
+   "context": "Konteks dari spreadsheet"
+  },
+  {
+   "no": 1,
+   "topic": "Paket & harga",
+   "question": "Mohon daftar tertulis semua item yang tercakup di paket Rp85,1 juta (venue, dekorasi, MUA, busana, entertainment, MC, WO, guest book, katering). Apakah semuanya sesuai Paket Mawar?",
+   "context": "Banyak item di Rincian Biaya bernilai Rp0 dan ditandai \"Termasuk paket\""
+  },
+  {
+   "no": 2,
+   "topic": "Paket & harga",
+   "question": "Dokumentasi: kami memakai Minimal Pictures (Rp9,5 juta). Apakah ada potongan harga atau pengurangan paket bila foto-video dari Tiga Dara tidak dipakai? Berapa nominalnya, atau bisa ditukar dengan tambahan lain (mis. porsi katering)?",
+   "context": "Paket Mawar memuat dokumentasi: album, cetak foto + frame, flashdisk, video klip 1 menit"
+  },
+  {
+   "no": 3,
+   "topic": "Paket & harga",
+   "question": "Mohon rincian sisa tagihan yang harus dilunasi: total, tambahan katering, dan tanggal jatuh tempo.",
+   "context": "Checklist vendor tertulis pelunasan Rp59,79 juta, sedangkan hitungan di Rincian Biaya sisanya jauh lebih besar (lihat Cek Data)"
+  },
+  {
+   "no": 4,
+   "topic": "Paket & harga",
+   "question": "Apa saja biaya yang mungkin muncul di luar paket (lembur, listrik/genset, parkir, kru, kebersihan)? Apakah tip untuk petugas kebersihan & keamanan gedung sudah termasuk?",
+   "context": "Paket menyebut bonus: 15 nasi box dan uang tip petugas kebersihan & keamanan gedung"
+  },
+  {
+   "no": 5,
+   "topic": "Paket & harga",
+   "question": "Bagaimana kebijakan perubahan tanggal, pembatalan, dan DP (hangus/dikembalikan)? Mohon dasar hukumnya tertulis di invoice atau kontrak.",
+   "context": "DP Rp6 juta sudah dibayar"
+  },
+  {
+   "no": 6,
+   "topic": "Katering",
+   "question": "Paket tertulis 500 pax, tetapi porsinya 400 buffet + 50 VIP (450). Mana yang benar? Apakah ada 50 porsi lain di luar itu?",
+   "context": "Rumus tambahan katering memakai kuota 450; label di Rincian Biaya \"500 Pax\""
+  },
+  {
+   "no": 7,
+   "topic": "Katering",
+   "question": "Harga tambahan Rp60.000/porsi: apakah sama untuk VIP dan umum? Kapan batas akhir menentukan jumlah final dan apakah boleh dikurangi bila tamu hadir lebih sedikit?",
+   "context": "Estimasi tamu 616 pax; tambahan sekitar 166 porsi"
+  },
+  {
+   "no": 8,
+   "topic": "Katering",
+   "question": "Mie goreng \"pilih salah satu\", tetapi kami menandai dua (Singapore dan sambal petir). Apakah bisa dua-duanya dan apakah ada biaya tambahan?",
+   "context": "Dua mie ditandai YA di sheet Menu Paket"
+  },
+  {
+   "no": 9,
+   "topic": "Katering",
+   "question": "Konfirmasi menu pondokan terpilih (Soto Ambengan, Sate Ayam + Lontong, Es Krim, Bakwan Malang, Pempek, Siomay) dan kambing guling +-50 porsi. Apakah 100 porsi per item cukup untuk 616 tamu?",
+   "context": "Pondokan: 6 item x 100 porsi"
+  },
+  {
+   "no": 10,
+   "topic": "Katering",
+   "question": "Konsumsi keluarga inti, panitia, dan vendor/kru: disediakan dari mana? Termasuk makanan setelah akad (30 porsi)?",
+   "context": "Ada pos Koordinator Konsumsi di PIC Keluarga"
+  },
+  {
+   "no": 11,
+   "topic": "Katering",
+   "question": "Area VIP: apakah cukup untuk 75 pax VIP (kuota paket 50 porsi)? Berapa meja, waiter, dan buffet khususnya?",
+   "context": "VIP estimasi 75 pax, kuota paket 50"
+  },
+  {
+   "no": 12,
+   "topic": "Venue",
+   "question": "Hall mana di Islamic Center Bekasi yang dipakai dan berapa kapasitas kursi/meja untuk +-616 tamu (pembagian tengah dan VIP)?",
+   "context": "Sheet Perbandingan Vendor menyebut Muzdalifah dan Noer Ali untuk vendor lain"
+  },
+  {
+   "no": 13,
+   "topic": "Venue",
+   "question": "Jam akses setup dan bongkar, durasi akad dan resepsi, serta batas jam selesai. Apakah ada denda keterlambatan?",
+   "context": null
+  },
+  {
+   "no": 14,
+   "topic": "Venue",
+   "question": "Apakah pelaminan, kamar rias, listrik/genset, dan sound venue sudah termasuk? Ada deposit/jaminan dan bagaimana pengembaliannya?",
+   "context": "Simulasi Biaya: pelaminan Rp1 juta dan kamar rias Rp450 ribu terpisah di tarif venue"
+  },
+  {
+   "no": 15,
+   "topic": "Venue",
+   "question": "Fasilitas hari H: parkir, ruang tunggu keluarga, ruang ganti, musala, toilet, akses lansia/difabel, keamanan, tempat menitip barang pribadi.",
+   "context": "Checklist keperluan tambahan di sheet Konsumsi & Persiapan"
+  },
+  {
+   "no": 16,
+   "topic": "Akad",
+   "question": "Siapa yang menyiapkan meja/kursi akad, sound system akad, dan perlengkapan wali & saksi? Jam kedatangan penghulu dan alur akad.",
+   "context": "Biaya penghulu Rp600 ribu dan tip Rp200 ribu masih Belum"
+  },
+  {
+   "no": 17,
+   "topic": "Busana & makeup",
+   "question": "Apakah Lise Wedding subkontraktor Tiga Dara? Jadwal fitting pengantin, ibu, dan ayah/abang, serta batas akhir perubahan ukuran.",
+   "context": "Fitting orang tua ada di daftar persiapan"
+  },
+  {
+   "no": 18,
+   "topic": "Busana & makeup",
+   "question": "Baju ibu: atasan sudah tidak diproduksi dan diganti dress. Mohon konfirmasi model, warna, dan foto contoh.",
+   "context": "Catatan di baris Baju Ibu"
+  },
+  {
+   "no": 19,
+   "topic": "Busana & makeup",
+   "question": "Paket memberi rias + busana untuk 4 among tamu dan 4 penerima tamu. Kami merencanakan baju untuk 48 among (Rp8,3 juta). Siapa saja yang dapat dari paket agar tidak membeli ganda?",
+   "context": "Baju Among Tamu: 22 gamis + 26 batik"
+  },
+  {
+   "no": 20,
+   "topic": "Busana & makeup",
+   "question": "Rias keluarga: siapa saja (4 orang), jam mulai rias, dan apakah ada touch-up selama acara?",
+   "context": null
+  },
+  {
+   "no": 21,
+   "topic": "Dekor & tema",
+   "question": "Tema dan warna belum ditentukan. Kapan batas akhir memilih, kapan sesi konsultasi dekor, dan apakah ada mockup/foto contoh?",
+   "context": "Checklist: menentukan tema pernikahan masih Belum"
+  },
+  {
+   "no": 22,
+   "topic": "Dekor & tema",
+   "question": "Konfirmasi item dekor: inisial pasangan, photobooth, papan foto, pergola, gazebo, lighting, 2 kotak angpau, 2 buku tamu, 2 kotak souvenir. Mana yang bisa dikustom?",
+   "context": "Daftar item dekor di sheet Menu Paket"
+  },
+  {
+   "no": 23,
+   "topic": "Acara",
+   "question": "Minta draft rundown akad dan resepsi, durasi MC, penampilan keyboard/penyanyi, dan cara request lagu.",
+   "context": null
+  },
+  {
+   "no": 24,
+   "topic": "Acara",
+   "question": "Peran WO: siapa PIC lapangan, berapa orang tim, dan apa pembagian tugas dengan PIC keluarga? Alur koordinasi dan kontak darurat hari H.",
+   "context": "Nama PIC keluarga belum diisi"
+  },
+  {
+   "no": 25,
+   "topic": "Acara",
+   "question": "Undangan online/website dan buku tamu digital (QR) di bonus paket: kapan siap, siapa yang mengelola, dan kapan data tamu final harus diserahkan?",
+   "context": "Undangan digital 386 pax, fisik 230 pax"
+  },
+  {
+   "no": 26,
+   "topic": "Dokumentasi",
+   "question": "Koordinasi Minimal Pictures dengan tim Tiga Dara: akses area, posisi, rundown, dan batas jam. Apakah ada tumpang tindih hasil (album, video klip)?",
+   "context": "Minimal Pictures sisa Rp6 juta"
+  },
+  {
+   "no": 27,
+   "topic": "Souvenir",
+   "question": "Paket menyebut 250 souvenir, sedangkan kami memesan tumbler 400 pcs. Apakah souvenir paket bisa dikurangi/diganti? Kapan dan di mana souvenir dikirim ke venue?",
+   "context": "Pengiriman souvenir dijadwalkan 1/12/2026 dan belum dicentang"
+  },
+  {
+   "no": 28,
+   "topic": "Hari H",
+   "question": "Penanganan amplop/kotak angpau, barang titipan, emergency kit, dan siapa yang membawa pulang perlengkapan setelah acara.",
+   "context": "Koordinator Amplop dan Barang di PIC Keluarga"
+  },
+  {
+   "no": 29,
+   "topic": "Timeline",
+   "question": "Sepakati tanggal: finalisasi jumlah tamu, finalisasi menu, fitting, pelunasan, walk-through venue, dan technical meeting berikutnya.",
+   "context": "Isi tanggal hari H di sheet Asumsi"
+  }
+ ],
+ "adminChecklist": [
+  [
+   "Daftar Persiapan",
+   "Progres / CPP",
+   "CPW"
+  ],
+  [
+   "Persiapan Awal",
+   null,
+   null
+  ],
+  [
+   "Pertemuan keluarga",
+   "Sudah",
+   null
+  ],
+  [
+   "Menentukan tanggal pernikahan",
+   "Sudah",
+   null
+  ],
+  [
+   "Menentukan tema pernikahan",
+   "Belum",
+   null
+  ],
+  [
+   "Menentukan estimasi budget yang akan dikeluarkan",
+   "Belum",
+   null
+  ],
+  [
+   "Administrasi Persiapan Pernikahan",
+   "CPP",
+   "CPW"
+  ],
+  [
+   "Surat Pengantar dari RT/RW",
+   "Belum",
+   "Sudah"
+  ],
+  [
+   "Fotocpy KTP",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Fotocopy KK",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Fotocopy Akta Kelahiran",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Fotocopy Ijazah terakhir",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Surat Keterangan Menikah (N1)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Surat Keterangan Asal-Usul Mempelai (N2)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Surat Pernyataan Persetujuan Mempelai (N3)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Surat Pernyataan Tentang Orang Tua (N4)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Foto Ukuran 3x2 Latar Biru 5 Lembar (CPP & CPW)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Fotocopy KTP Wali Nikah",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Fotocopy KTP 2 Orang Saksi Nikah",
+   "Belum",
+   "Belum"
+  ],
+  [
+   "Keterangan Sudah Vaksin TT (CPW)",
+   "Sudah",
+   "Sudah"
+  ],
+  [
+   "Urusan KUA",
+   null,
+   null
+  ],
+  [
+   "Pendaftaran Nikah di KUA",
+   "Belum",
+   null
+  ],
+  [
+   "Bimbingan pra-nikah dari KUA",
+   "Belum",
+   null
+  ]
+ ],
+ "picRoles": [
+  [
+   "Jenis Pekerjaan",
+   "Deskripsi"
+  ],
+  [
+   "Koordinator Vendor",
+   "Menjadi penghubung vendor Tigadara Catering & Minimal Pictures"
+  ],
+  [
+   "Koordinator Konsumsi",
+   "Memastikan konsumsi keluarga inti dan panitia"
+  ],
+  [
+   "Koordinator Mahar & Cincin",
+   "Menjaga cincin, mahar, dan perlengkapan akad"
+  ],
+  [
+   "Koordinator Seserahan",
+   "Memastikan seserahan tersedia dan tertata"
+  ],
+  [
+   "Koordinator Barang CPP",
+   "Menjaga barang pribadi, hadiah, amplop, dan perlengkapan setelah acara"
+  ],
+  [
+   "Koordinator Barang CPW",
+   "Menjaga barang pribadi, hadiah, amplop, dan perlengkapan setelah acara"
+  ],
+  [
+   "Koordinator Penghulu",
+   "Mengurus koordinasi penghulu, wali, saksi, dan dokumen"
+  ],
+  [
+   "Koordinator Amplop",
+   "Menjaga dan mengamankan kotak amplop"
+  ],
+  [
+   "Koordinator Souvenir (Penerima Tamu)",
+   "Mengatur distribusi souvenir"
+  ],
+  [
+   "Koordinator Buku Tamu (Penerima Tamu)",
+   "Mengelola daftar kehadiran tamu"
+  ],
+  [
+   "Among Tamu",
+   "Menyambut dan mengarahkan tamu"
+  ]
+ ],
+ "seserahanBoxes": [
+  [
+   1,
+   "Set couple",
+   "optional (ga juga gapapa)"
+  ],
+  [
+   2,
+   "Set alat shalat",
+   null
+  ],
+  [
+   3,
+   "Tas dan jam tangan",
+   "optional (ga juga gapapa)"
+  ],
+  [
+   4,
+   "Sepatu dan dompet",
+   "optional (ga juga gapapa)"
+  ],
+  [
+   5,
+   "Set makeup",
+   "mau ada beberapa bagian yg di takeout gapapa"
+  ],
+  [
+   6,
+   "Set skincare",
+   "mau ada beberapa bagian yg di takeout gapapa"
+  ],
+  [
+   7,
+   "Set bodycare",
+   "mau ada beberapa bagian yg di takeout gapapa"
+  ],
+  [
+   8,
+   "Ringbox",
+   null
+  ],
+  [
+   9,
+   "Mahar akrilik",
+   null
+  ]
+ ],
+ "vendorComparison": [
+  [
+   "Nama Vendor",
+   "Kontak",
+   "Spesialisasi",
+   "Tipe Paket",
+   "Jumlah Pax",
+   "Harga",
+   "Venue",
+   "Dipilih"
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   500,
+   107000000,
+   "Islamic Center Bekasi",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   300,
+   76000000,
+   "Aula Masjid Nurani Kranji",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   500,
+   175000000,
+   "Aston Imperial Ballroom",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   500,
+   133000000,
+   "Grand Metropolitan Ballroom",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   300,
+   75000000,
+   "Aula Masjid Al-Azhar Summarecon Bekasi",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   500,
+   115000000,
+   "Jambur Djawata",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   500,
+   95000000,
+   "Masjid As-Shodri Cikunir",
+   null
+  ],
+  [
+   "Rahmandiri",
+   "ig: rahmandiricatering\nwa: 081285475451 (Alfi)",
+   "Catering & WP",
+   "All In",
+   3000,
+   100000000,
+   "Aston Legacy Hall",
+   null
+  ],
+  [
+   "Aston Hotel Bekasi - Hello WO",
+   "ig: hello_weddingorganizer\nig: astonimperialbekasi",
+   "WO",
+   "All In",
+   400,
+   107000000,
+   "Aston Legacy Hall",
+   null
+  ],
+  [
+   "Aston Hotel Bekasi - Hello WO",
+   "ig: hello_weddingorganizer\nig: astonimperialbekasi",
+   "WO",
+   "All In",
+   500,
+   115000000,
+   "Aston Legacy Hall",
+   null
+  ],
+  [
+   "Ghina Rasa Catering",
+   "ig: grccatering\nwa: 081905581339",
+   "Catering",
+   "All In",
+   400,
+   81000000,
+   "Masjid As-Shodri Cikunir",
+   null
+  ],
+  [
+   "Puspita Sawargi",
+   "ig: puspitasawargi",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Kreasi Wedding",
+   "ig: kreasi.wedding.id",
+   "WO",
+   "WO",
+   500,
+   10500000,
+   null,
+   null
+  ],
+  [
+   "Kreasi Wedding",
+   "ig: kreasi.wedding.id",
+   "WO",
+   "All In",
+   400,
+   126000000,
+   "Islamic Center Bekasi - Muzdalifah",
+   null
+  ],
+  [
+   "Kreasi Wedding",
+   "ig: kreasi.wedding.id",
+   "WO",
+   "All In",
+   400,
+   128000000,
+   "Islamic Center Bekasi - Noer Ali",
+   null
+  ],
+  [
+   "Tiga dara Catering",
+   "ig: tigadaracatering_official",
+   "Catering",
+   "All In",
+   500,
+   85100000,
+   "Islamic Center Bekasi",
+   "✓ Dipilih"
+  ]
+ ],
+ "menu": [
+  [
+   "Item Paket",
+   "Dipilih"
+  ],
+  [
+   "1. Buffet Utama Lezat 400 Porsi (Tengah) + 50 Porsi (VIP), Terdiri Dari :",
+   null
+  ],
+  [
+   "a. Nasi, Pilih Dua :",
+   null
+  ],
+  [
+   "- Nasi Putih",
+   "✓"
+  ],
+  [
+   "- Nasi Goreng Jawa (Best Seller 1)",
+   "✓"
+  ],
+  [
+   "- Nasi Goreng XO (Best Seller 2)",
+   null
+  ],
+  [
+   "- Nasi Goreng Oriental",
+   null
+  ],
+  [
+   "- Nasi Goreng Teri",
+   null
+  ],
+  [
+   "- Nasi Goreng Sosis",
+   null
+  ],
+  [
+   "- Nasi Goreng Kunyit",
+   null
+  ],
+  [
+   "- Nasi Goreng Nanas Dengan Kismis",
+   null
+  ],
+  [
+   "- Nasi Goreng Kampung Ikan Asin",
+   null
+  ],
+  [
+   "- Nasi Goreng Tomyam",
+   null
+  ],
+  [
+   "- Nasi Goreng Ijo Royo",
+   null
+  ],
+  [
+   "- Nasi Goreng Rawon",
+   null
+  ],
+  [
+   "- Nasi Goreng Daun Jeruk",
+   null
+  ],
+  [
+   "- Nasi Goreng Rendang",
+   null
+  ],
+  [
+   "- Nasi Goreng Suroboyoan",
+   null
+  ],
+  [
+   "b. Noodles, Pilih Salah Satu :",
+   null
+  ],
+  [
+   "- Mie Goreng Singapore (Best Seller)",
+   "✓"
+  ],
+  [
+   "- Mie goreng",
+   null
+  ],
+  [
+   "- Mie goreng sambal XO",
+   null
+  ],
+  [
+   "- Mie goreng sambal cabe hijau",
+   null
+  ],
+  [
+   "- Mie goreng sambal balacan",
+   null
+  ],
+  [
+   "- Mie goreng sambal petir tiga dara (Best Seller)",
+   "✓"
+  ],
+  [
+   "- Mie goreng Sambal rica",
+   null
+  ],
+  [
+   "- Mie tumis curry",
+   null
+  ],
+  [
+   "- Mie bangladesh",
+   null
+  ],
+  [
+   "- Mie goreng seafood",
+   null
+  ],
+  [
+   "- Kwetiaw",
+   null
+  ],
+  [
+   "c. Soup, Pilih Salah Satu :",
+   null
+  ],
+  [
+   "- Soup Manten Tiga Dara (Best Seller 1)",
+   "✓"
+  ],
+  [
+   "- Soup Tomyam (Best Seller 2)",
+   null
+  ],
+  [
+   "- Soup Bakso Sosis",
+   null
+  ],
+  [
+   "- Soup Ayam Jagung",
+   null
+  ],
+  [
+   "- Soup Asam Pedas Szechuan Style",
+   null
+  ],
+  [
+   "- Soup Makaroni Dengan Bakso",
+   null
+  ],
+  [
+   "- Soup Ayam Dengan Jamur",
+   null
+  ],
+  [
+   "- Soup Ikan Jimbaran",
+   null
+  ],
+  [
+   "- Soup Konro",
+   null
+  ],
+  [
+   "d. Ayam, Pilih Salah Satu :",
+   null
+  ],
+  [
+   "- Ayam Rica-Rica (Best Seller 1)",
+   "✓"
+  ],
+  [
+   "- Ayam Bumbu Rujak",
+   null
+  ],
+  [
+   "- Ayam Cabai Hijau",
+   null
+  ],
+  [
+   "- Ayam Balado",
+   null
+  ],
+  [
+   "- Ayam Blackpaper",
+   null
+  ],
+  [
+   "- Ayam Sambal Matah",
+   null
+  ],
+  [
+   "- Ayam Rendang",
+   null
+  ],
+  [
+   "- Ayam Bumbu Kari",
+   null
+  ],
+  [
+   "- Ayam Kuluyuk",
+   null
+  ],
+  [
+   "- Ayam Goreng Saus Padang",
+   null
+  ],
+  [
+   "- Ayam Goreng Betutu",
+   null
+  ],
+  [
+   "- Ayam Goreng Szechuan Dengan Cabai Kering",
+   null
+  ],
+  [
+   "- Ayam Goreng Mentega",
+   null
+  ],
+  [
+   "- Ayam Woku",
+   null
+  ],
+  [
+   "- Ayam Goreng Saos Curry",
+   null
+  ],
+  [
+   "- Ayam Goreng Saos Oley",
+   null
+  ],
+  [
+   "- Ayam Goreng Saos Hawaian",
+   null
+  ],
+  [
+   "- Ayam Kungpau",
+   null
+  ],
+  [
+   "- Ayam Bumbu Madura",
+   null
+  ],
+  [
+   "- Ayam Goreng Lengkuas",
+   null
+  ],
+  [
+   "- Ayam Koto Gadang",
+   null
+  ],
+  [
+   "- Ayam Saos Tiga Dara",
+   null
+  ],
+  [
+   "e. Ikan, Pilih Salah Satu :",
+   null
+  ],
+  [
+   "- Ikan Dori Fillet Asam Manis (Best Seller 1)",
+   "✓"
+  ],
+  [
+   "- Ikan Goreng Saus Lemon (Best Seller 2)",
+   null
+  ],
+  [
+   "- Ikan Goreng Saus Padang",
+   null
+  ],
+  [
+   "- Ikan Goreng Saus Thai",
+   null
+  ],
+  [
+   "- Ikan Goreng Cabai Hijau",
+   null
+  ],
+  [
+   "- Ikan Bumbu Rujak",
+   null
+  ],
+  [
+   "- Ikan Bumbu Balado",
+   null
+  ],
+  [
+   "- Ikan Garang Asam",
+   null
+  ],
+  [
+   "- Ikan Pesmol",
+   null
+  ],
+  [
+   "- Ikan Sambal Matah",
+   null
+  ],
+  [
+   "- Ikan Goreng Saus Singapore",
+   null
+  ],
+  [
+   "- Ikan Goreng Saus Teriyaki",
+   null
+  ],
+  [
+   "- Ikan Goreng Saus Asam Padeh",
+   null
+  ],
+  [
+   "- Ikan Dori Fillet Saos Curry",
+   null
+  ],
+  [
+   "- Ikan Dori Fillet Saos Oley",
+   null
+  ],
+  [
+   "- Ikan Dori Fillet Saos Hawaian",
+   null
+  ],
+  [
+   "- Ikan Saos Honey Barbeque (HBBQ)",
+   null
+  ],
+  [
+   "- Ikan Saos Green Mayo",
+   null
+  ],
+  [
+   "- Ikan Saos Curry Mayo",
+   null
+  ],
+  [
+   "f. Salad, Pilih Salah Satu :",
+   null
+  ],
+  [
+   "- Asinan Sayuran (Best Seller 1)",
+   null
+  ],
+  [
+   "- Salad Bangkok (Best Seller 2)",
+   null
+  ],
+  [
+   "- Rujak Pengantin",
+   null
+  ],
+  [
+   "- Karedok",
+   "✓"
+  ],
+  [
+   "- Salad Kentang Dengan Sayuran",
+   null
+  ],
+  [
+   "g. Aneka Pudding, Dapat Dua-Duanya :",
+   null
+  ],
+  [
+   "- Coklat",
+   "✓"
+  ],
+  [
+   "- Strawberry",
+   "✓"
+  ],
+  [
+   "h. Aneka Soft Drink, Dapat Dua-Duanya :",
+   null
+  ],
+  [
+   "- Fanta",
+   "✓"
+  ],
+  [
+   "- Coca-Cola",
+   "✓"
+  ],
+  [
+   "i. Aneka Buah, Pilih Dua :",
+   null
+  ],
+  [
+   "- Semangka",
+   "✓"
+  ],
+  [
+   "- Melon",
+   "✓"
+  ],
+  [
+   "- Pepaya",
+   null
+  ],
+  [
+   "- Nanas",
+   null
+  ],
+  [
+   "j. Kerupuk Udang",
+   null
+  ],
+  [
+   "k. Mini Cake",
+   null
+  ],
+  [
+   "l. Air Mineral",
+   null
+  ],
+  [
+   "2. Pondokan Lezat Pilih 6 Item, Masing-Masing 100 Porsi",
+   null
+  ],
+  [
+   "a. 1 Ekor Kambing Guling (+ - 50 Porsi)",
+   null
+  ],
+  [
+   "b. Aneka Soto",
+   null
+  ],
+  [
+   "- Soto Ayam",
+   null
+  ],
+  [
+   "- Soto Mie",
+   null
+  ],
+  [
+   "- Soto Ambengan",
+   "✓"
+  ],
+  [
+   "- Rawon Daging",
+   null
+  ],
+  [
+   "c. Aneka Sate",
+   null
+  ],
+  [
+   "- Sate Ayam + Lontong (Best Seller)",
+   "✓"
+  ],
+  [
+   "- Sate Padang + Ketupat",
+   null
+  ],
+  [
+   "d. Aneka Minuman",
+   null
+  ],
+  [
+   "- Es Krim",
+   "✓"
+  ],
+  [
+   "- Es Cendol",
+   null
+  ],
+  [
+   "- Es Dawet",
+   null
+  ],
+  [
+   "- Es Slendang Mayang",
+   null
+  ],
+  [
+   "- Es Cincau",
+   null
+  ],
+  [
+   "- Es Doger",
+   null
+  ],
+  [
+   "- Es Capucino Cincau",
+   null
+  ],
+  [
+   "- Juice Jambu Asli",
+   null
+  ],
+  [
+   "- Juice Mangga Asli",
+   null
+  ],
+  [
+   "- Juice Jeruk Asli",
+   null
+  ],
+  [
+   "- Kopi Jura 50 cup ( Minimum Order 100)",
+   null
+  ],
+  [
+   "e. Jajanan Lainnya,",
+   null
+  ],
+  [
+   "- Bakwan Malang (Best Seller)",
+   "✓"
+  ],
+  [
+   "- Batagor",
+   null
+  ],
+  [
+   "- Tekwan",
+   null
+  ],
+  [
+   "- Pempek",
+   "✓"
+  ],
+  [
+   "- Siomay",
+   "✓"
+  ],
+  [
+   "- Kebab",
+   null
+  ],
+  [
+   "- Coklat Fountain",
+   null
+  ],
+  [
+   "- Jasuke (50 Porsi)",
+   null
+  ],
+  [
+   "f. Aneka Bubur",
+   null
+  ],
+  [
+   "- Bubur Kacang Ijo",
+   null
+  ],
+  [
+   "- Bubur Sum Sum",
+   null
+  ],
+  [
+   "g. Aneka Bakso",
+   null
+  ],
+  [
+   "- Bakso Urat (Best Seller)",
+   null
+  ],
+  [
+   "- Cuanki (50 Porsi)",
+   null
+  ],
+  [
+   "3. Rias Cantik, Busana Mewah dan Aksesoris Indah",
+   null
+  ],
+  [
+   "a. Rias Busana Akad Mempelai Pria Wanita",
+   null
+  ],
+  [
+   "b. Rias Busana Resepsi Mempelai Pria Wanita",
+   null
+  ],
+  [
+   "c. Rias Busana Resepsi Untuk 4 Orang Tua",
+   null
+  ],
+  [
+   "d. Rias Busana Untuk 4 Orang Among Tamu",
+   null
+  ],
+  [
+   "e. Rias Busana Untuk 4 Orang Penerima Tamu",
+   null
+  ],
+  [
+   "f. Hand Bouquet",
+   null
+  ],
+  [
+   "4. Pelaminan Megah Dekorasi Indah",
+   null
+  ],
+  [
+   "a. Pelaminan Mewah Dan Indah Sampai Dengan 10 Meter",
+   null
+  ],
+  [
+   "b. Kursi Pelaminan Nan Mewah",
+   null
+  ],
+  [
+   "c. Meja Dan Kursi Akad Yang di Dekor",
+   null
+  ],
+  [
+   "d. 3 Vas Bunga Romantis Di Pelaminan",
+   null
+  ],
+  [
+   "e. Taman Depan Pelaminan Nan Indah",
+   null
+  ],
+  [
+   "f. Red Carpet",
+   null
+  ],
+  [
+   "g. Dekorasi Photobooth Dengan Bunga-Bunga Yg Cantik",
+   null
+  ],
+  [
+   "h. Dekorasi Meja Buffet Mewah Standar Hotel Bintang Lima Dengan Bunga Nan Cantik",
+   null
+  ],
+  [
+   "i. Dekorasi Meja Desert Dengan Bunga Nan Cantik",
+   null
+  ],
+  [
+   "j. 2 Initial Huruf Pasangan Yang Sedang Berbahagia",
+   null
+  ],
+  [
+   "k. Dekorasi Untuk Organ Tunggal",
+   null
+  ],
+  [
+   "l. 6 Standing Flower Dengan Bunga Hidup Nan Cantik",
+   null
+  ],
+  [
+   "m. Pagar Dan Gate VIP Menjaga Privacy Keluarga Terdekat",
+   null
+  ],
+  [
+   "n. Round Table Untuk VIP Dengan Standar Hotel Bintang Lima",
+   null
+  ],
+  [
+   "o. Dekorasi Meja Buffet Mewah Dan Waiternya Untuk di VIP area",
+   null
+  ],
+  [
+   "p. Pergola Di Pintu Masuk Utama",
+   null
+  ],
+  [
+   "q. Pergola Dipintu Masuk VIP",
+   null
+  ],
+  [
+   "r. 2 Kotak Tempat Souvenir",
+   null
+  ],
+  [
+   "s. Colour Lighting",
+   null
+  ],
+  [
+   "t. Papan Foto Ukuran Besar",
+   null
+  ],
+  [
+   "u. Gazebo Utama Di Pintu Masuk Ukuran 2,5M x 2,5M",
+   null
+  ],
+  [
+   "v. Gazebo Buffet Ukuran 2M x 2M (Jika Ruangan Luas)",
+   null
+  ],
+  [
+   "w. 2 Meja Tamu",
+   null
+  ],
+  [
+   "x. 2 Buah Kotak Angpau",
+   null
+  ],
+  [
+   "5. Dokumentasi",
+   null
+  ],
+  [
+   "a. Foto dan Video Shooting",
+   null
+  ],
+  [
+   "b. 1 Album Kolase Eksklusif Uk. 20 X 30 10 Sheet (20 Hal)",
+   null
+  ],
+  [
+   "c. 1 Cetak Foto + Frame Uk. 40 X 50",
+   null
+  ],
+  [
+   "d. 1 Box Exclusive Tempat Album",
+   null
+  ],
+  [
+   "e. Mini Studio",
+   null
+  ],
+  [
+   "f. 1 Flasdisk Isi File Foto Video",
+   null
+  ],
+  [
+   "g. Video Klip 1 Menit Untuk di Upload ke Sosial Media (Instagram, Facebook, dll)",
+   null
+  ],
+  [
+   "6. Perlengkapan",
+   null
+  ],
+  [
+   "a. 250 Pcs Souvenir Utk Tamu, Lucu dan Kekinian",
+   null
+  ],
+  [
+   "b. 2 Janur Yang Romantis + 2 Papan Nama Mempelai",
+   null
+  ],
+  [
+   "c. 2 Buku Tamu Dengan Cover Mewah",
+   null
+  ],
+  [
+   "7. Entertainment",
+   null
+  ],
+  [
+   "a. Master Of Ceremony (MC) Dengan Suara Yang Merdu",
+   null
+  ],
+  [
+   "b. Keyboard + Keyboardis",
+   null
+  ],
+  [
+   "c. Singer/Penyanyi",
+   null
+  ],
+  [
+   "d. Sound System + Mic Untuk Akad Dan Resepsi",
+   null
+  ],
+  [
+   "e. Soundman",
+   null
+  ],
+  [
+   "f. Team WO Mengatur Seluruh Rangkaian Acara",
+   null
+  ],
+  [
+   "8. Protokol Kesehatan",
+   null
+  ],
+  [
+   "a. Pengambilan Makanan Dilayani Oleh Waiter",
+   null
+  ],
+  [
+   "9. Bonus",
+   null
+  ],
+  [
+   "a. Undangan Online/Website",
+   null
+  ],
+  [
+   "b. Buku Tamu Online / Digital dengan Scan QR code",
+   null
+  ],
+  [
+   "c. Rundown Acara",
+   null
+  ],
+  [
+   "d. Makanan Setelah Akad (Nasi Bakar/Snack Box/Lontong Sayur/Bubur Cakalang 30 Porsi)",
+   null
+  ],
+  [
+   "e. 15 Nasi Box Untuk Orang Kebersihan dan Keamanan Gedung",
+   null
+  ],
+  [
+   "f. Uang Tip Untuk Orang Kebersihan dan Keamanan Gedung",
+   null
+  ]
+ ]
+}

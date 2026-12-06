@@ -1,0 +1,475 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==========================================
+// ENUMS
+// ==========================================
+
+enum MemberRole {
+  OWNER
+  PARTNER
+}
+
+enum MemberStatus {
+  ACTIVE
+  REMOVED
+}
+
+enum TaskStatus {
+  TODO
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum TaskPriority {
+  LOW
+  MEDIUM
+  HIGH
+  URGENT
+}
+
+enum TaskCategory {
+  ADMINISTRATION
+  VENUE
+  CATERING
+  DECORATION
+  ATTIRE
+  MAKEUP
+  DOCUMENTATION
+  INVITATION
+  MAHAR
+  SOUVENIR
+  CEREMONY
+  RECEPTION
+  OTHER
+}
+
+enum VendorStatus {
+  PROSPECT
+  CONTACTED
+  NEGOTIATION
+  DEAL
+  COMPLETED
+  CANCELLED
+}
+
+enum TransactionType {
+  EXPENSE
+  INCOME
+}
+
+enum TransactionStatus {
+  PLANNED
+  PAID
+  CANCELLED
+}
+
+enum ScheduleType {
+  PREPARATION
+  WEDDING_DAY
+}
+
+enum NoteStatus {
+  DRAFT
+  DISCUSSION
+  APPROVED
+  ARCHIVED
+}
+
+enum ReminderStatus {
+  PENDING
+  SENT
+  DISMISSED
+}
+
+// ==========================================
+// USER & AUTHENTICATION
+// ==========================================
+
+model User {
+  id           String  @id @default(cuid())
+  name         String
+  email        String  @unique
+  passwordHash String
+  image        String?
+
+  members     WeddingMember[]
+  invitations WeddingInvitation[] @relation("InvitationCreator")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([email])
+}
+
+// ==========================================
+// WEDDING WORKSPACE
+// ==========================================
+
+model Wedding {
+  id    String @id @default(cuid())
+  title String
+
+  partnerOne String?
+  partnerTwo String?
+
+  weddingDate  DateTime
+  venue        String?
+  venueAddress String?
+  timezone     String   @default("Asia/Jakarta")
+  currency     String   @default("IDR")
+
+  totalBudget Decimal? @db.Decimal(15, 2)
+  description String?
+
+  /// Free-form evaluation written after the event (Post-Wedding module).
+  postWeddingNotes String?
+
+  members      WeddingMember[]
+  invitations  WeddingInvitation[]
+  tasks        Task[]
+  categories   BudgetCategory[]
+  vendors      Vendor[]
+  transactions FinancialTransaction[]
+  schedules    EventSchedule[]
+  documents    Document[]
+  notes        Note[]
+  activityLogs ActivityLog[]
+  reminders    Reminder[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingDate])
+}
+
+model WeddingMember {
+  id        String @id @default(cuid())
+  weddingId String
+  userId    String
+
+  role   MemberRole   @default(PARTNER)
+  status MemberStatus @default(ACTIVE)
+
+  wedding Wedding @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  user    User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  assignedTasks Task[]        @relation("TaskAssignee")
+  createdTasks  Task[]        @relation("TaskCreator")
+  authoredNotes Note[]        @relation("NoteAuthor")
+  activities    ActivityLog[]
+  reminders     Reminder[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([weddingId, userId])
+  @@index([userId])
+}
+
+model WeddingInvitation {
+  id          String @id @default(cuid())
+  weddingId   String
+  createdById String
+
+  email      String
+  tokenHash  String    @unique
+  expiresAt  DateTime
+  acceptedAt DateTime?
+
+  wedding   Wedding @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  createdBy User    @relation("InvitationCreator", fields: [createdById], references: [id])
+
+  createdAt DateTime @default(now())
+
+  @@index([email])
+  @@index([weddingId])
+}
+
+// ==========================================
+// CHECKLIST
+// ==========================================
+
+model Task {
+  id        String @id @default(cuid())
+  weddingId String
+
+  title       String
+  description String?
+
+  category TaskCategory @default(OTHER)
+  status   TaskStatus   @default(TODO)
+  priority TaskPriority @default(MEDIUM)
+
+  dueDate     DateTime?
+  completedAt DateTime?
+
+  assigneeId String?
+  creatorId  String
+
+  wedding  Wedding        @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  assignee WeddingMember? @relation("TaskAssignee", fields: [assigneeId], references: [id], onDelete: SetNull)
+  creator  WeddingMember  @relation("TaskCreator", fields: [creatorId], references: [id])
+
+  documents Document[]
+  reminders Reminder[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, status])
+  @@index([weddingId, dueDate])
+  @@index([assigneeId])
+}
+
+// ==========================================
+// BUDGET
+// ==========================================
+
+model BudgetCategory {
+  id        String @id @default(cuid())
+  weddingId String
+
+  name          String
+  description   String?
+  plannedAmount Decimal @default(0) @db.Decimal(15, 2)
+
+  wedding      Wedding                @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  transactions FinancialTransaction[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([weddingId, name])
+  @@index([weddingId])
+}
+
+// ==========================================
+// VENDORS
+// ==========================================
+
+model Vendor {
+  id        String @id @default(cuid())
+  weddingId String
+
+  name        String
+  category    String
+  contactName String?
+  phone       String?
+  email       String?
+  website     String?
+  instagram   String?
+
+  packageName String?
+  agreedPrice Decimal?     @db.Decimal(15, 2)
+  status      VendorStatus @default(PROSPECT)
+
+  contractDate DateTime?
+  notes        String?
+
+  wedding      Wedding                @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  transactions FinancialTransaction[]
+  documents    Document[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, status])
+  @@index([weddingId, category])
+}
+
+// ==========================================
+// FINANCIAL TRANSACTIONS
+// ==========================================
+
+model FinancialTransaction {
+  id        String @id @default(cuid())
+  weddingId String
+
+  categoryId String?
+  vendorId   String?
+
+  type   TransactionType   @default(EXPENSE)
+  status TransactionStatus @default(PLANNED)
+
+  title       String
+  description String?
+  amount      Decimal @db.Decimal(15, 2)
+
+  dueDate DateTime?
+  paidAt  DateTime?
+
+  paymentMethod   String?
+  referenceNumber String?
+
+  wedding  Wedding         @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  category BudgetCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
+  vendor   Vendor?         @relation(fields: [vendorId], references: [id], onDelete: SetNull)
+
+  documents Document[]
+  reminders Reminder[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, type, status])
+  @@index([weddingId, dueDate])
+  @@index([vendorId])
+}
+
+// ==========================================
+// TIMELINE & RUNDOWN
+// ==========================================
+
+model EventSchedule {
+  id        String @id @default(cuid())
+  weddingId String
+
+  title       String
+  description String?
+
+  type ScheduleType @default(PREPARATION)
+
+  startAt  DateTime
+  endAt    DateTime?
+  location String?
+  picName  String?
+  picPhone String?
+
+  sortOrder   Int     @default(0)
+  isCompleted Boolean @default(false)
+
+  wedding Wedding @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+
+  documents Document[]
+  reminders Reminder[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, type, startAt])
+}
+
+// ==========================================
+// DOCUMENT CENTER
+// ==========================================
+
+model Document {
+  id        String @id @default(cuid())
+  weddingId String
+
+  taskId        String?
+  vendorId      String?
+  transactionId String?
+  scheduleId    String?
+
+  uploadedById String
+
+  name         String
+  originalName String
+  mimeType     String
+  size         BigInt
+  storageKey   String
+
+  description String?
+
+  wedding     Wedding               @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  task        Task?                 @relation(fields: [taskId], references: [id], onDelete: SetNull)
+  vendor      Vendor?               @relation(fields: [vendorId], references: [id], onDelete: SetNull)
+  transaction FinancialTransaction? @relation(fields: [transactionId], references: [id], onDelete: SetNull)
+  schedule    EventSchedule?        @relation(fields: [scheduleId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId])
+  @@index([taskId])
+  @@index([vendorId])
+  @@index([transactionId])
+}
+
+// ==========================================
+// NOTES & DECISIONS
+// ==========================================
+
+model Note {
+  id        String @id @default(cuid())
+  weddingId String
+  authorId  String
+
+  title   String
+  content String
+  status  NoteStatus @default(DRAFT)
+
+  wedding Wedding       @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  author  WeddingMember @relation("NoteAuthor", fields: [authorId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, status])
+}
+
+// ==========================================
+// ACTIVITY LOG
+// ==========================================
+
+model ActivityLog {
+  id        String  @id @default(cuid())
+  weddingId String
+  actorId   String?
+
+  action     String
+  entityType String
+  entityId   String?
+
+  metadata Json?
+
+  wedding Wedding        @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  actor   WeddingMember? @relation(fields: [actorId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+
+  @@index([weddingId, createdAt])
+  @@index([entityType, entityId])
+}
+
+// ==========================================
+// REMINDERS
+// ==========================================
+
+model Reminder {
+  id          String @id @default(cuid())
+  weddingId   String
+  recipientId String
+
+  taskId        String?
+  transactionId String?
+  scheduleId    String?
+
+  title    String
+  message  String?
+  remindAt DateTime
+
+  status ReminderStatus @default(PENDING)
+
+  wedding   Wedding       @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+  recipient WeddingMember @relation(fields: [recipientId], references: [id], onDelete: Cascade)
+
+  task        Task?                 @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  transaction FinancialTransaction? @relation(fields: [transactionId], references: [id], onDelete: Cascade)
+  schedule    EventSchedule?        @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, remindAt, status])
+  @@index([recipientId])
+}
