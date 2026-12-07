@@ -47,22 +47,40 @@ Total anggaran = total rincian + dana cadangan 10% (rumus sheet Ringkasan) dan d
 
 ## Image Docker otomatis (GitHub Actions)
 
-`.github/workflows/docker-publish.yml` berjalan setiap push ke `main` (dan bisa dijalankan manual dari tab Actions). Workflow membangun dua image dan mem-publish ke GitHub Packages (ghcr.io):
+`.github/workflows/docker-publish.yml` berjalan setiap push ke `main` dan setiap tag `vX.Y.Z`. Workflow membangun dua image dan mem-publish ke GitHub Packages (ghcr.io):
 
 | Image | Target Dockerfile | Isi |
 |---|---|---|
 | `ghcr.io/<owner>/<repo>` | `runner` | Aplikasi |
 | `ghcr.io/<owner>/<repo>-migrate` | `migrator` | `prisma migrate deploy` |
 
-Tag: `latest` dan `sha-<7 karakter commit>`. Login memakai `GITHUB_TOKEN` bawaan, tidak perlu secret tambahan.
+Tag image mengikuti semantic version dari tag git:
+
+| Pemicu | Tag image |
+|---|---|
+| push ke `main` | `edge`, `sha-<7 karakter commit>` |
+| tag `v1.4.2` | `1.4.2`, `1.4`, `1`, `latest` |
+| tag `v1.5.0-rc.1` | `1.5.0-rc.1` (tanpa `latest`) |
+| tag `v0.3.0` | `0.3.0`, `0.3`, `latest` (tag `0` tidak dibuat) |
+
+Cara merilis versi baru:
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+Naikkan patch untuk perbaikan (0.1.0 → 0.1.1), minor untuk fitur baru, major untuk perubahan yang merusak. Di server, pakai tag versi yang pasti (misalnya `:0.1.0`), bukan `edge`.
+
+Login memakai `GITHUB_TOKEN` bawaan, tidak perlu secret tambahan.
 
 Untuk memakai image jadi, ganti `build:` di `docker-compose.yml` dengan `image:`:
 
 ```yaml
   migrate:
-    image: ghcr.io/<owner>/<repo>-migrate:latest
+    image: ghcr.io/<owner>/<repo>-migrate:0.1.0
   app:
-    image: ghcr.io/<owner>/<repo>:latest
+    image: ghcr.io/<owner>/<repo>:0.1.0
 ```
 
 Package baru di ghcr.io berstatus private. Di server, login dulu dengan personal access token (scope `read:packages`):
