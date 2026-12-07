@@ -12,6 +12,8 @@ npm run db:seed                 # data dari Rencana_Pernikahan_Rapi_v2.xlsx, khu
 npm run dev
 ```
 
+Di Docker (data contoh, hanya untuk uji coba): `docker compose --profile seed run --rm seed`
+
 Akun seed: `ahmad@wedora.test` (pemilik) dan `herlina@wedora.test` (pasangan), password `wedora-dev-2027` (ubah lewat `SEED_PASSWORD`).
 
 ## Production

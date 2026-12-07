@@ -31,6 +31,24 @@ services:
       - wedora
     restart: "no"
 
+  # Hanya untuk data contoh (dev/uji coba). Tidak ikut `docker compose up`.
+  # Jalankan: docker compose --profile seed run --rm seed
+  seed:
+    profiles: ["seed"]
+    build:
+      context: .
+      target: migrator
+    command: ["npx", "prisma", "db", "seed"]
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      SEED_PASSWORD: ${SEED_PASSWORD:-wedora-dev-2027}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - wedora
+    restart: "no"
+
   app:
     build:
       context: .
