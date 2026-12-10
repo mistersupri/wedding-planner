@@ -120,6 +120,12 @@ function comparisonVendors() {
 }
 
 async function main() {
+  // SEED_IF_EMPTY=1: dipakai Docker Compose. Isi data awal hanya pada database kosong,
+  // sehingga aman dijalankan di setiap start dan tidak menimpa data yang sudah dipakai.
+  if (process.env.SEED_IF_EMPTY === "1" && (await prisma.user.count()) > 0) {
+    console.log("Seed dilewati: database sudah berisi user.");
+    return;
+  }
   console.log("Menghapus data lama…");
   await prisma.wedding.deleteMany({ where: { title: "Ahmad & Herlina" } });
   await prisma.user.deleteMany({ where: { email: { in: ["ahmad@wedora.test", "herlina@wedora.test"] } } });
