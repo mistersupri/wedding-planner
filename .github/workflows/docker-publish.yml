@@ -3,7 +3,8 @@ name: Publish Docker image
 on:
   push:
     branches: [main]
-    tags: ["v*.*.*"]
+    # Both "v1.2.3" and "1.2.3" are accepted: a tag made without the v prefix used to be ignored.
+    tags: ["v[0-9]*.[0-9]*.[0-9]*", "[0-9]*.[0-9]*.[0-9]*"]
   workflow_dispatch:
 
 concurrency:
@@ -49,12 +50,12 @@ jobs:
         uses: docker/metadata-action@v5
         with:
           images: ${{ env.REGISTRY }}/${{ github.repository }}${{ matrix.suffix }}
-          # Tag git vX.Y.Z -> X.Y.Z, X.Y, X dan latest (prerelease seperti v1.0.0-rc.1 tidak mendapat latest).
+          # Tag git vX.Y.Z atau X.Y.Z -> X.Y.Z, X.Y, X dan latest (prerelease seperti v1.0.0-rc.1 tidak mendapat latest).
           # Push ke main tanpa tag -> edge dan sha-xxxxxxx.
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}
-            type=semver,pattern={{major}},enable=${{ !startsWith(github.ref, 'refs/tags/v0.') }}
+            type=semver,pattern={{major}},enable=${{ !startsWith(github.ref, 'refs/tags/v0.') && !startsWith(github.ref, 'refs/tags/0.') }}
             type=edge,branch=main
             type=sha,format=short
 
