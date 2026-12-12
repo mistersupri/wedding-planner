@@ -50,6 +50,14 @@ const verbs: Record<string, string> = {
   "note.approved": "menyepakati keputusan",
   "note.deleted": "menghapus catatan",
   "reminder.created": "memasang pengingat",
+  "guest.created": "menambah tamu",
+  "guest.updated": "mengubah data tamu",
+  "guest.deleted": "menghapus tamu",
+  "committee.created": "menambah anggota kepanitiaan",
+  "committee.updated": "mengubah anggota kepanitiaan",
+  "committee.deleted": "menghapus anggota kepanitiaan",
+  "bulk.deleted": "menghapus beberapa data sekaligus",
+  "import.completed": "mengimpor data dari Excel",
 };
 
 export function describeActivity(action: string) {

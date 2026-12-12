@@ -8,6 +8,8 @@ import { Tag } from "@/components/ui/tag";
 import { EmptyState } from "@/components/ui/empty-state";
 import { buttonClass } from "@/components/ui/button";
 import { TaskDialog } from "@/features/checklist/task-dialog";
+import { IoMenu } from "@/features/io/io-menu";
+import { BulkBar, BulkProvider, RowCheck, SelectToggle } from "@/features/bulk/bulk";
 import { DueLabel } from "@/features/shared-due";
 import { toggleTaskAction } from "@/server/actions/tasks";
 import { enumOptions, taskCategoryLabel, taskPriorityLabel, taskStatusLabel } from "@/lib/labels";
@@ -55,8 +57,8 @@ export default async function ChecklistPage({ searchParams }: { searchParams: Pr
   for (const t of tasks) groups.set(t.category, [...(groups.get(t.category) ?? []), t]);
 
   return (
-    <>
-      <PageHeader title="Checklist" actions={<TaskDialog members={memberOpts} />}>
+    <BulkProvider entity="task" noun="tugas" toggleMode>
+      <PageHeader title="Checklist" actions={<><IoMenu entity="tasks" noun="tugas" /><SelectToggle /><TaskDialog members={memberOpts} /></>}>
         <div className="flex max-w-sm items-center gap-3">
           <span className="num shrink-0">
             {done} dari {active} selesai
@@ -105,6 +107,8 @@ export default async function ChecklistPage({ searchParams }: { searchParams: Pr
         </div>
       </form>
 
+      <BulkBar />
+
       {tasks.length === 0 ? (
         <Card>
           {filtered ? (
@@ -130,6 +134,7 @@ export default async function ChecklistPage({ searchParams }: { searchParams: Pr
                   const completed = t.status === "COMPLETED";
                   return (
                     <li key={t.id} className="flex items-start gap-3 px-4 py-3 sm:px-5">
+                      <RowCheck id={t.id} label={t.title} />
                       <form action={toggleTaskAction}>
                         <input type="hidden" name="id" value={t.id} />
                         <button
@@ -173,6 +178,6 @@ export default async function ChecklistPage({ searchParams }: { searchParams: Pr
           ))}
         </div>
       )}
-    </>
+    </BulkProvider>
   );
 }

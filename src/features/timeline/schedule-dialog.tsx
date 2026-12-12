@@ -8,6 +8,7 @@ import { SelectField, TextAreaField, TextField } from "@/components/ui/field";
 import { FormActions, FormMessage, SubmitButton } from "@/components/ui/form-bits";
 import { useActionModal } from "@/components/shared/use-action-modal";
 import { ConfirmAction } from "@/components/shared/confirm-action";
+import { EditButton } from "@/components/shared/edit-button";
 import { saveScheduleAction, deleteScheduleAction } from "@/server/actions/timeline";
 import { enumOptions, scheduleTypeLabel } from "@/lib/labels";
 import { toDateTimeInput } from "@/lib/format";
@@ -30,9 +31,12 @@ export function ScheduleDialog({ item, defaultType = "PREPARATION", defaultStart
   return (
     <>
       {item ? (
-        <button type="button" onClick={m.show} className="text-left text-sm font-medium hover:text-accent hover:underline underline-offset-4">
-          {item.title}
-        </button>
+        <div className="flex items-start justify-between gap-2">
+          <button type="button" onClick={m.show} className="text-left text-sm font-medium hover:text-accent hover:underline underline-offset-4">
+            {item.title}
+          </button>
+          <EditButton onClick={m.show} label={item.title} />
+        </div>
       ) : (
         <Button onClick={m.show}>
           <Plus className="size-4" aria-hidden /> {defaultType === "WEDDING_DAY" ? "Tambah agenda" : "Tambah jadwal"}

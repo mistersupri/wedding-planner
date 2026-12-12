@@ -9,7 +9,7 @@ export const rupiah = z
   .pipe(z.string().min(1, "Isi nominal").max(15, "Nominal terlalu besar"))
   .transform(Number);
 
-const optionalRupiah = z
+export const optionalRupiah = z
   .string()
   .optional()
   .transform((s) => (s ? s.replace(/[^\d]/g, "") : ""))
@@ -88,6 +88,9 @@ export const transactionSchema = z.object({
   paidAt: optionalDate,
   paymentMethod: optionalText(60),
   referenceNumber: optionalText(120),
+  budgetAmount: optionalRupiah,
+  billedAmount: optionalRupiah,
+  dpAmount: optionalRupiah,
 });
 
 export const budgetTotalSchema = z.object({ totalBudget: optionalRupiah });
@@ -139,4 +142,37 @@ export const reminderSchema = z.object({
   taskId: z.string().optional(),
   transactionId: z.string().optional(),
   scheduleId: z.string().optional(),
+});
+
+const side = z.enum(["PARTNER_ONE", "PARTNER_TWO", "BOTH", "OTHER"]);
+
+const pax = z
+  .string()
+  .optional()
+  .transform((s, ctx) => {
+    if (!s) return 1;
+    const n = Number(s.replace(/[^\d]/g, ""));
+    if (!Number.isInteger(n) || n < 1 || n > 999) {
+      ctx.addIssue({ code: "custom", message: "Isi 1 sampai 999" });
+      return z.NEVER;
+    }
+    return n;
+  });
+
+export const guestSchema = z.object({
+  name: z.string({ error: "Nama wajib diisi" }).trim().min(1, "Nama wajib diisi").max(120),
+  side,
+  relation: optionalText(80),
+  phone: optionalText(40),
+  pax,
+  rsvp: z.enum(["PENDING", "CONFIRMED", "DECLINED"]).default("PENDING"),
+  notes: optionalText(1000),
+});
+
+export const committeeSchema = z.object({
+  workType: z.string({ error: "Jenis pekerjaan wajib diisi" }).trim().min(1, "Jenis pekerjaan wajib diisi").max(120),
+  workDescription: optionalText(2000),
+  fullName: z.string({ error: "Nama lengkap wajib diisi" }).trim().min(1, "Nama lengkap wajib diisi").max(120),
+  side,
+  relation: optionalText(120),
 });

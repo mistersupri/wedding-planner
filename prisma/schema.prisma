@@ -83,6 +83,20 @@ enum NoteStatus {
   ARCHIVED
 }
 
+/// Which side of the wedding a person belongs to (family of partnerOne / partnerTwo).
+enum Side {
+  PARTNER_ONE
+  PARTNER_TWO
+  BOTH
+  OTHER
+}
+
+enum RsvpStatus {
+  PENDING
+  CONFIRMED
+  DECLINED
+}
+
 enum ReminderStatus {
   PENDING
   SENT
@@ -143,6 +157,8 @@ model Wedding {
   notes        Note[]
   activityLogs ActivityLog[]
   reminders    Reminder[]
+  guests       Guest[]
+  committee    CommitteeMember[]
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -309,6 +325,12 @@ model FinancialTransaction {
   paymentMethod   String?
   referenceNumber String?
 
+  /// Planning figures for this budget line. Informational: only `amount` with
+  /// status PAID reduces the remaining budget (PRD 7.1).
+  budgetAmount Decimal? @db.Decimal(15, 2) // nominal anggaran
+  billedAmount Decimal? @db.Decimal(15, 2) // nominal tagihan
+  dpAmount     Decimal? @db.Decimal(15, 2) // nominal DP
+
   wedding  Wedding         @relation(fields: [weddingId], references: [id], onDelete: Cascade)
   category BudgetCategory? @relation(fields: [categoryId], references: [id], onDelete: SetNull)
   vendor   Vendor?         @relation(fields: [vendorId], references: [id], onDelete: SetNull)
@@ -439,6 +461,49 @@ model ActivityLog {
 
   @@index([weddingId, createdAt])
   @@index([entityType, entityId])
+}
+
+// ==========================================
+// GUESTS & COMMITTEE
+// ==========================================
+
+model Guest {
+  id        String @id @default(cuid())
+  weddingId String
+
+  name     String
+  side     Side       @default(BOTH)
+  relation String? // hubungan, mis. "Keluarga", "Teman kantor"
+  phone    String?
+  pax      Int        @default(1)
+  rsvp     RsvpStatus @default(PENDING)
+  notes    String?
+
+  wedding Wedding @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, side])
+  @@index([weddingId, name])
+}
+
+model CommitteeMember {
+  id        String @id @default(cuid())
+  weddingId String
+
+  workType        String // jenis pekerjaan
+  workDescription String? // deskripsi pekerjaan
+  fullName        String
+  side            Side    @default(BOTH) // pihak
+  relation        String? // relasi, mis. "Kakak kandung Ahmad"
+
+  wedding Wedding @relation(fields: [weddingId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([weddingId, workType])
 }
 
 // ==========================================

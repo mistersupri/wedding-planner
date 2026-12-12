@@ -7,6 +7,7 @@ import { Modal } from "@/components/ui/modal";
 import { MoneyField, SelectField, TextAreaField, TextField } from "@/components/ui/field";
 import { FormActions, FormMessage, SubmitButton } from "@/components/ui/form-bits";
 import { useActionModal } from "@/components/shared/use-action-modal";
+import { EditButton } from "@/components/shared/edit-button";
 import { saveVendorAction } from "@/server/actions/vendors";
 import { enumOptions, vendorStatusLabel } from "@/lib/labels";
 import { toDateInput } from "@/lib/format";
@@ -27,20 +28,24 @@ export type VendorValues = {
   notes: string | null;
 };
 
-export function VendorDialog({ vendor, categories }: { vendor?: VendorValues; categories: string[] }) {
+export function VendorDialog({ vendor, categories, trigger = "button" }: { vendor?: VendorValues; categories: string[]; trigger?: "button" | "icon" }) {
   const m = useActionModal(saveVendorAction);
   const fe = m.state.fieldErrors ?? {};
   return (
     <>
-      <Button variant={vendor ? "secondary" : "primary"} onClick={m.show}>
-        {vendor ? (
-          "Ubah data vendor"
-        ) : (
-          <>
-            <Plus className="size-4" aria-hidden /> Tambah vendor
-          </>
-        )}
-      </Button>
+      {vendor && trigger === "icon" ? (
+        <EditButton onClick={m.show} label={vendor.name} />
+      ) : (
+        <Button variant={vendor ? "secondary" : "primary"} onClick={m.show}>
+          {vendor ? (
+            "Ubah data vendor"
+          ) : (
+            <>
+              <Plus className="size-4" aria-hidden /> Tambah vendor
+            </>
+          )}
+        </Button>
+      )}
       <Modal open={m.open} onClose={m.close} title={vendor ? `Ubah ${vendor.name}` : "Vendor baru"} wide>
         <ActionForm key={m.formKey} action={m.formAction} className="grid gap-4 sm:grid-cols-2" noValidate>
           {vendor ? <input type="hidden" name="id" value={vendor.id} /> : null}

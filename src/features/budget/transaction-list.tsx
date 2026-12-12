@@ -18,6 +18,9 @@ type Row = {
   paidAt: Date | null;
   paymentMethod: string | null;
   referenceNumber: string | null;
+  budgetAmount?: unknown;
+  billedAmount?: unknown;
+  dpAmount?: unknown;
   category?: { name: string } | null;
   vendor?: { name: string } | null;
 };
@@ -38,6 +41,9 @@ export function toTxValues(t: Row): TxValues {
     paidAt: t.paidAt?.toISOString() ?? null,
     paymentMethod: t.paymentMethod,
     referenceNumber: t.referenceNumber,
+    budgetAmount: t.budgetAmount == null ? null : Number(t.budgetAmount),
+    billedAmount: t.billedAmount == null ? null : Number(t.billedAmount),
+    dpAmount: t.dpAmount == null ? null : Number(t.dpAmount),
   };
 }
 
@@ -71,6 +77,7 @@ export function TransactionList({ rows, categories, vendors, showVendor = true }
                 {t.type === "INCOME" ? "+" : ""}
                 {formatRupiah(amount)}
               </span>
+              <TransactionDialog trigger="icon" tx={toTxValues(t)} categories={categories} vendors={vendors} />
               {t.status === "PLANNED" && t.type === "EXPENSE" ? (
                 <form action={markPaidAction}>
                   <input type="hidden" name="id" value={t.id} />

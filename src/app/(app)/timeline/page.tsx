@@ -9,6 +9,7 @@ import { Card } from "@/components/ui/card";
 import { EmptyState } from "@/components/ui/empty-state";
 import { ScheduleDialog, type ScheduleValues } from "@/features/timeline/schedule-dialog";
 import { toggleScheduleAction } from "@/server/actions/timeline";
+import { BulkBar, BulkProvider, RowCheck, SelectToggle } from "@/features/bulk/bulk";
 import { daysUntil } from "@/lib/finance";
 import { formatDateLong } from "@/lib/format";
 
@@ -38,10 +39,15 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
   weddingStart.setHours(7, 0, 0, 0);
 
   return (
-    <>
+    <BulkProvider entity="schedule" noun="jadwal" toggleMode>
       <PageHeader
         title="Timeline & Rundown"
-        actions={view === "rundown" ? <ScheduleDialog defaultType="WEDDING_DAY" defaultStart={weddingStart.toISOString()} /> : <ScheduleDialog />}
+        actions={
+          <>
+            <SelectToggle />
+            {view === "rundown" ? <ScheduleDialog defaultType="WEDDING_DAY" defaultStart={weddingStart.toISOString()} /> : <ScheduleDialog />}
+          </>
+        }
       >
         <span className="num">{formatDateLong(wedding.weddingDate)}</span>
         {wedding.venue ? ` · ${wedding.venue}` : ""}
@@ -63,6 +69,8 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
         ))}
       </nav>
 
+      <BulkBar />
+
       {view === "rundown" ? (
         items.length === 0 ? (
           <Card>
@@ -74,7 +82,9 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
           <Card>
             <ol>
               {items.map((it, i) => (
-                <li key={it.id} className={`grid grid-cols-[4.5rem_1fr] gap-4 px-4 py-4 sm:grid-cols-[6rem_1fr] sm:px-5 ${i ? "border-t border-line" : ""}`}>
+                <li key={it.id} className={`flex items-start gap-3 px-4 py-4 sm:px-5 ${i ? "border-t border-line" : ""}`}>
+                  <RowCheck id={it.id} label={it.title} />
+                  <div className="grid min-w-0 flex-1 grid-cols-[4.5rem_1fr] gap-4 sm:grid-cols-[6rem_1fr]">
                   <div className="num font-display text-2xl leading-none font-semibold text-accent sm:text-[28px]">
                     {hm(it.startAt)}
                     {it.endAt ? <span className="mt-1 block font-sans text-[12px] font-normal text-muted">s.d. {hm(it.endAt)}</span> : null}
@@ -91,6 +101,7 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
                         </>
                       ) : null}
                     </p>
+                  </div>
                   </div>
                 </li>
               ))}
@@ -115,6 +126,7 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
                     const late = !it.isCompleted && d < 0;
                     return (
                       <li key={it.id} className="flex items-start gap-3 px-4 py-3 sm:px-5">
+                        <RowCheck id={it.id} label={it.title} />
                         <form action={toggleScheduleAction}>
                           <input type="hidden" name="id" value={it.id} />
                           <button type="submit" aria-label={it.isCompleted ? `Tandai belum: ${it.title}` : `Tandai selesai: ${it.title}`} aria-pressed={it.isCompleted} className="-m-2.5 inline-flex size-11 items-center justify-center">
@@ -143,6 +155,6 @@ export default async function TimelinePage({ searchParams }: { searchParams: Pro
           ))}
         </div>
       )}
-    </>
+    </BulkProvider>
   );
 }

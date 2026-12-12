@@ -184,12 +184,21 @@ async function main() {
   }
 
   // Transactions: paid part becomes PAID, the remainder becomes PLANNED.
-  const tx = (d: { title: string; amount: number; status: "PAID" | "PLANNED"; item: Item; description?: string | null }) =>
-    prisma.financialTransaction.create({
+  // The planning figures (anggaran, tagihan, DP) describe the whole spreadsheet
+  // line, so only the first transaction of a line carries them; otherwise the
+  // category totals would count the same invoice twice.
+  const figured = new Set<Item>();
+  const tx = (d: { title: string; amount: number; status: "PAID" | "PLANNED"; item: Item; description?: string | null }) => {
+    const first = !figured.has(d.item);
+    figured.add(d.item);
+    return prisma.financialTransaction.create({
       data: {
         weddingId: wedding.id,
         title: d.title,
         amount: d.amount,
+        budgetAmount: first ? d.item.total : null,
+        billedAmount: first ? d.item.total : null,
+        dpAmount: first && d.item.paid > 0 && d.item.paid < d.item.total ? d.item.paid : null,
         status: d.status,
         type: "EXPENSE",
         categoryId: catIds.get(d.item.category) ?? null,
@@ -197,6 +206,7 @@ async function main() {
         description: d.description ?? null,
       },
     });
+  };
 
   for (const it of items) {
     if (it.inPackage) continue; // Rp0, covered by the Tiga Dara package
@@ -281,7 +291,7 @@ async function main() {
     { title: "Pilih satu menu mie", category: "CATERING", priority: "MEDIUM", description: "Paket: pilih salah satu. Yang tercentang dua: Mie Goreng Singapore dan Mie goreng sambal petir." },
     { title: "Pesan hias mahar dan hias seserahan", category: "MAHAR", priority: "MEDIUM", description: "Rencana Rp600.000 (mahar) + Rp300.000 (seserahan). Shoulder bag Alona juga belum dibayar." },
     { title: "Beli baju among tamu", category: "ATTIRE", priority: "MEDIUM", description: "22 gamis + 26 batik. Cek dulu 4 among tamu + 4 penerima tamu yang sudah dapat busana dari paket agar tidak dobel." },
-    { title: "Isi nama PIC keluarga", category: "OTHER", priority: "HIGH", description: "11 peran di sheet PIC Keluarga belum ada namanya. Daftar peran ada di Catatan." },
+    { title: "Isi nama PIC keluarga", category: "OTHER", priority: "HIGH", description: "11 peran di sheet PIC Keluarga belum ada namanya. Daftar peran ada di halaman Kepanitiaan." },
     { title: "Siapkan biaya penghulu dan tip", category: "CEREMONY", priority: "MEDIUM", description: "Biaya bawa penghulu Rp600.000 + tip Rp200.000." },
     { title: "Pesan penginapan dan transport", category: "OTHER", priority: "LOW" },
     { title: "Minta draft rundown akad & resepsi dari WO", category: "RECEPTION", priority: "HIGH", description: "Setelah ada, masukkan ke Timeline > Rundown hari H." },
@@ -379,7 +389,14 @@ async function main() {
     ],
   });
 
+  // Kepanitiaan: roles come from the "PIC Keluarga" sheet; nobody is named there yet.
+  const roles = (data.picRoles as (string | null)[][]).filter((r) => r[0] && r[0] !== "Jenis Pekerjaan");
+  await prisma.committeeMember.createMany({
+    data: roles.map((r) => ({ weddingId: wedding.id, workType: r[0]!, workDescription: r[1] ?? null, fullName: "Belum ditentukan", side: "BOTH" as const })),
+  });
+
   const counts = {
+    committee: roles.length,
     transactions: await prisma.financialTransaction.count({ where: { weddingId: wedding.id } }),
     tasks: tasks.length,
     vendors: await prisma.vendor.count({ where: { weddingId: wedding.id } }),

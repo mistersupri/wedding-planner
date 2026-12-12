@@ -67,6 +67,26 @@ export function categoryBreakdown(
   });
 }
 
+export type LedgerTx = TxLike & { budgetAmount?: number | null; billedAmount?: number | null; dpAmount?: number | null };
+
+/**
+ * Column totals for a group of budget rows. Cancelled rows and income are left
+ * out of the planning columns; `paid` and `outstanding` follow the same rules
+ * as the rest of the app (only EXPENSE + PAID is spent).
+ */
+export function ledgerTotals(txs: LedgerTx[]) {
+  const spend = txs.filter((t) => t.type === "EXPENSE" && t.status !== "CANCELLED");
+  const add = (pick: (t: LedgerTx) => number | null | undefined) => spend.reduce((a, t) => a + (pick(t) ?? 0), 0);
+  return {
+    budget: add((t) => t.budgetAmount),
+    billed: add((t) => t.billedAmount),
+    dp: add((t) => t.dpAmount),
+    amount: add((t) => t.amount),
+    paid: sumWhere(txs, "EXPENSE", "PAID"),
+    outstanding: sumWhere(txs, "EXPENSE", "PLANNED"),
+  };
+}
+
 /** Whole days from `now` to `target`, counted on calendar dates in the given IANA zone. */
 export function daysUntil(target: Date, now: Date, timeZone = "Asia/Jakarta") {
   const fmt = new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" });

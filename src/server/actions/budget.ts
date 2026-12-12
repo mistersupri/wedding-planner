@@ -77,6 +77,9 @@ export async function saveTransactionAction(_: ActionState, fd: FormData): Promi
       paidAt: d.status === "PAID" ? (d.paidAt ?? new Date()) : null,
       paymentMethod: d.paymentMethod ?? null,
       referenceNumber: d.referenceNumber ?? null,
+      budgetAmount: d.budgetAmount,
+      billedAmount: d.billedAmount,
+      dpAmount: d.dpAmount,
     };
     await prisma.$transaction(async (tx) => {
       if (raw.id) {

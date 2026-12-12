@@ -90,3 +90,9 @@ Package baru di ghcr.io berstatus private. Di server, login dulu dengan personal
 ```bash
 echo "$GHCR_TOKEN" | docker login ghcr.io -u <username-github> --password-stdin
 ```
+
+## Impor dan ekspor
+
+Halaman Anggaran, Daftar Tamu, Kepanitiaan, Checklist, dan Vendor punya tombol **Ekspor Excel**, **Ekspor PDF**, dan **Impor Excel**.
+Impor memakai templat `.xlsx` dari dialog Impor; semua baris dicek dulu dan tidak ada yang tersimpan bila ada satu baris salah.
+Impor dari PDF tidak tersedia (tabel di PDF tidak bisa dibaca dengan andal).

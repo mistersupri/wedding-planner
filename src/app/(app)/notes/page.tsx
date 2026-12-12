@@ -9,6 +9,7 @@ import { Card } from "@/components/ui/card";
 import { Tag } from "@/components/ui/tag";
 import { EmptyState } from "@/components/ui/empty-state";
 import { NoteDialog } from "@/features/notes/note-dialog";
+import { BulkBar, BulkProvider, RowCheck } from "@/features/bulk/bulk";
 import { noteStatusLabel } from "@/lib/labels";
 
 export const metadata = { title: "Catatan & Keputusan" };
@@ -31,7 +32,7 @@ export default async function NotesPage({ searchParams }: { searchParams: Promis
   const count = (s: string) => counts.find((c) => c.status === s)?._count ?? 0;
 
   return (
-    <>
+    <BulkProvider entity="note" noun="catatan">
       <PageHeader title="Catatan & Keputusan" actions={<NoteDialog />}>
         Tempat diskusi berdua: ide, pertanyaan untuk vendor, dan keputusan yang sudah disepakati.
       </PageHeader>
@@ -47,6 +48,8 @@ export default async function NotesPage({ searchParams }: { searchParams: Promis
         ))}
       </nav>
 
+      <BulkBar />
+
       {notes.length === 0 ? (
         <Card>
           <EmptyState title={filter ? `Tidak ada catatan berstatus ${noteStatusLabel[filter].toLowerCase()}` : "Belum ada catatan"} action={<NoteDialog />} />
@@ -56,7 +59,10 @@ export default async function NotesPage({ searchParams }: { searchParams: Promis
           {notes.map((n) => (
             <Card key={n.id} as="article" className={`mb-5 break-inside-avoid ${n.status === "APPROVED" ? "border-ok/40" : ""}`}>
               <div className="flex items-start justify-between gap-3 px-4 pt-4 sm:px-5">
-                <h2 className="font-display text-xl leading-snug font-semibold">{n.title}</h2>
+                <div className="flex min-w-0 items-start gap-3">
+                  <span className="pt-1"><RowCheck id={n.id} label={n.title} /></span>
+                  <h2 className="font-display text-xl leading-snug font-semibold">{n.title}</h2>
+                </div>
                 <Tag tone={tone[n.status]}>{noteStatusLabel[n.status]}</Tag>
               </div>
               <p className="line-clamp-[10] px-4 pt-2 text-sm whitespace-pre-line sm:px-5">{n.content}</p>
@@ -70,6 +76,6 @@ export default async function NotesPage({ searchParams }: { searchParams: Promis
           ))}
         </div>
       )}
-    </>
+    </BulkProvider>
   );
 }

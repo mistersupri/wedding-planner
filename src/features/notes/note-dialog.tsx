@@ -8,6 +8,7 @@ import { SelectField, TextAreaField, TextField } from "@/components/ui/field";
 import { FormActions, FormMessage, SubmitButton } from "@/components/ui/form-bits";
 import { useActionModal } from "@/components/shared/use-action-modal";
 import { ConfirmAction } from "@/components/shared/confirm-action";
+import { EditButton } from "@/components/shared/edit-button";
 import { saveNoteAction, deleteNoteAction } from "@/server/actions/notes";
 import { enumOptions, noteStatusLabel } from "@/lib/labels";
 
@@ -19,9 +20,7 @@ export function NoteDialog({ note }: { note?: NoteValues }) {
   return (
     <>
       {note ? (
-        <Button variant="ghost" size="sm" onClick={m.show}>
-          Buka & ubah
-        </Button>
+        <EditButton onClick={m.show} label={note.title} />
       ) : (
         <Button onClick={m.show}>
           <Plus className="size-4" aria-hidden /> Tulis catatan

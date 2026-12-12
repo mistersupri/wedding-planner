@@ -8,6 +8,7 @@ import { MoneyField, SelectField, TextAreaField, TextField } from "@/components/
 import { FormActions, FormMessage, SubmitButton } from "@/components/ui/form-bits";
 import { useActionModal } from "@/components/shared/use-action-modal";
 import { ConfirmAction } from "@/components/shared/confirm-action";
+import { EditButton } from "@/components/shared/edit-button";
 import { saveCategoryAction, saveTransactionAction, updateTotalBudgetAction, deleteCategoryAction, deleteTransactionAction } from "@/server/actions/budget";
 import { enumOptions, txStatusLabel, txTypeLabel } from "@/lib/labels";
 import { toDateInput } from "@/lib/format";
@@ -86,6 +87,9 @@ export type TxValues = {
   paidAt: string | null;
   paymentMethod: string | null;
   referenceNumber: string | null;
+  budgetAmount: number | null;
+  billedAmount: number | null;
+  dpAmount: number | null;
 };
 
 export function TransactionDialog({
@@ -100,7 +104,8 @@ export function TransactionDialog({
   categories: Opt[];
   vendors: Opt[];
   defaults?: Partial<TxValues>;
-  trigger?: "button" | "title";
+  /** button: primary add; add: small add (inside a category); title: title link; icon: pencil. */
+  trigger?: "button" | "add" | "title" | "icon";
   label?: string;
 }) {
   const m = useActionModal(saveTransactionAction);
@@ -112,16 +117,25 @@ export function TransactionDialog({
         <button type="button" onClick={m.show} className="text-left font-medium hover:text-accent hover:underline underline-offset-4">
           {tx.title}
         </button>
+      ) : trigger === "icon" && tx ? (
+        <EditButton onClick={m.show} label={tx.title} />
+      ) : trigger === "add" ? (
+        <Button variant="secondary" size="sm" onClick={m.show}>
+          <Plus className="size-4" aria-hidden /> {label ?? "Tambah"}
+        </Button>
       ) : (
         <Button onClick={m.show}>
           <Plus className="size-4" aria-hidden /> {label ?? "Catat transaksi"}
         </Button>
       )}
-      <Modal open={m.open} onClose={m.close} title={tx ? "Ubah transaksi" : "Catat transaksi"} description="DP, cicilan, pelunasan, atau pengeluaran lain. Hanya pengeluaran berstatus Dibayar yang mengurangi sisa anggaran." wide>
+      <Modal open={m.open} onClose={m.close} title={tx ? "Ubah transaksi" : "Catat transaksi"} description="DP, cicilan, pelunasan, atau pengeluaran lain. Hanya nominal transaksi berstatus Dibayar yang mengurangi sisa anggaran; anggaran, tagihan, dan DP adalah catatan." wide>
         <ActionForm key={m.formKey} action={m.formAction} className="grid gap-4 sm:grid-cols-2" noValidate>
           {tx ? <input type="hidden" name="id" value={tx.id} /> : null}
           <TextField label="Judul" name="title" defaultValue={v.title} placeholder="Contoh: DP paket all-in" error={fe.title} required className="sm:col-span-2" autoFocus />
-          <MoneyField label="Nominal (Rp)" name="amount" defaultValue={money(v.amount)} error={fe.amount} required />
+          <MoneyField label="Nominal anggaran (Rp)" name="budgetAmount" defaultValue={money(v.budgetAmount)} error={fe.budgetAmount} hint="Rencana dana untuk item ini." />
+          <MoneyField label="Nominal tagihan (Rp)" name="billedAmount" defaultValue={money(v.billedAmount)} error={fe.billedAmount} hint="Total tagihan dari vendor." />
+          <MoneyField label="Nominal DP (Rp)" name="dpAmount" defaultValue={money(v.dpAmount)} error={fe.dpAmount} hint="Uang muka yang disepakati." />
+          <MoneyField label="Nominal transaksi (Rp)" name="amount" defaultValue={money(v.amount)} error={fe.amount} required hint="Jumlah yang dibayar atau akan dibayar." />
           <SelectField label="Status" name="status" options={enumOptions(txStatusLabel)} defaultValue={v.status ?? "PLANNED"} />
           <SelectField label="Kategori" name="categoryId" options={categories.map((c) => ({ value: c.id, label: c.name }))} placeholder="Tanpa kategori" defaultValue={v.categoryId ?? ""} />
           <SelectField label="Vendor" name="vendorId" options={vendors.map((c) => ({ value: c.id, label: c.name }))} placeholder="Bukan pembayaran vendor" defaultValue={v.vendorId ?? ""} />

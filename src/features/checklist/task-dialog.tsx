@@ -9,6 +9,7 @@ import { SelectField, TextAreaField, TextField } from "@/components/ui/field";
 import { FormActions, FormMessage, SubmitButton } from "@/components/ui/form-bits";
 import { useActionModal } from "@/components/shared/use-action-modal";
 import { ConfirmAction } from "@/components/shared/confirm-action";
+import { EditButton } from "@/components/shared/edit-button";
 import { saveTaskAction, deleteTaskAction, createReminderAction } from "@/server/actions/tasks";
 import { enumOptions, taskCategoryLabel, taskPriorityLabel, taskStatusLabel } from "@/lib/labels";
 import { initialState } from "@/lib/action-result";
@@ -33,9 +34,12 @@ export function TaskDialog({ task, members, triggerLabel }: { task?: TaskValues;
   return (
     <>
       {task ? (
-        <button type="button" onClick={m.show} className="text-left text-sm leading-snug font-medium hover:text-accent hover:underline underline-offset-4">
-          {task.title}
-        </button>
+        <div className="flex items-start justify-between gap-2">
+          <button type="button" onClick={m.show} className="text-left text-sm leading-snug font-medium hover:text-accent hover:underline underline-offset-4">
+            {task.title}
+          </button>
+          <EditButton onClick={m.show} label={task.title} />
+        </div>
       ) : (
         <Button onClick={m.show}>
           <Plus className="size-4" aria-hidden />

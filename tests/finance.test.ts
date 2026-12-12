@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { summarizeBudget, vendorBalance, categoryBreakdown, daysUntil, type TxLike } from "../src/lib/finance";
+import { summarizeBudget, vendorBalance, categoryBreakdown, daysUntil, ledgerTotals, type TxLike } from "../src/lib/finance";
 
 const tx = (type: TxLike["type"], status: TxLike["status"], amount: number, extra: Partial<TxLike> = {}): TxLike => ({ type, status, amount, ...extra });
 
@@ -65,5 +65,26 @@ describe("daysUntil", () => {
     // 2026-12-06 18:00 UTC is already 7 Dec in Jakarta
     expect(daysUntil(wedding, new Date("2026-12-06T18:00:00Z"))).toBe(40);
     expect(daysUntil(wedding, new Date("2027-01-16T10:00:00+07:00"))).toBe(0);
+  });
+});
+
+describe("ledgerTotals", () => {
+  it("sums planning columns for live expenses only and keeps paid/outstanding rules", () => {
+    const t = ledgerTotals([
+      { ...tx("EXPENSE", "PAID", 6_000_000), budgetAmount: 50_000_000, billedAmount: 45_000_000, dpAmount: 6_000_000 },
+      { ...tx("EXPENSE", "PLANNED", 39_000_000), billedAmount: 39_000_000 },
+      { ...tx("EXPENSE", "CANCELLED", 9_000_000), budgetAmount: 9_000_000, billedAmount: 9_000_000 },
+      { ...tx("INCOME", "PAID", 20_000_000), budgetAmount: 1 },
+    ]);
+    expect(t.budget).toBe(50_000_000);
+    expect(t.billed).toBe(84_000_000);
+    expect(t.dp).toBe(6_000_000);
+    expect(t.amount).toBe(45_000_000);
+    expect(t.paid).toBe(6_000_000);
+    expect(t.outstanding).toBe(39_000_000);
+  });
+
+  it("treats missing figures as zero", () => {
+    expect(ledgerTotals([tx("EXPENSE", "PLANNED", 10)])).toMatchObject({ budget: 0, billed: 0, dp: 0, amount: 10 });
   });
 });
